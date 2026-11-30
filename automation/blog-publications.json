@@ -119,8 +119,13 @@
       "publishedAt": "2026-11-30",
       "isoWeek": "2026-W49",
       "linkedin": {
-        "status": "pending"
-      }
+        "status": "published",
+        "text": "Por qué tu cuerpo se tensa con quien dices estar bien\n\nDices que tu relación es tranquila. Y llevas meses con la mandíbula apretada cuando oyes llegar sus llaves.\n\nComo no hay gritos, piensas que hay paz. Pero a veces no hay pelea porque tú dejaste de decir lo que sientes hace mucho. Silencio no es acuerdo. Es ausencia.\n\nLa calma es que nadie te toque. La paz es poder ser tú y que nadie se vaya.\n\nhttps://sergiogarciaterapeuta.es/blog-cuerpo-tenso-relacion-tranquila",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533087800578154497/",
+        "id": "urn:li:activity:7533087800578154497",
+        "publishedAt": "2026-11-30"
+      },
+      "deploymentVerifiedAt": "2026-11-30"
     }
   ]
 }
