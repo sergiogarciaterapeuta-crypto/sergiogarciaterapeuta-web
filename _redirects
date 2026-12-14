@@ -72,6 +72,8 @@ http://www.sergiogarciaterapeuta.com/* https://sergiogarciaterapeuta.es/:splat 3
 /crisis-existencial.html   /crisis-existencial   301!
 /crisis-existencial   /crisis-existencial.html   200
 
+/blog-decir-si-cuando-querias-decir-no.html /blog-decir-si-cuando-querias-decir-no 301!
+/blog-decir-si-cuando-querias-decir-no /blog-decir-si-cuando-querias-decir-no.html 200
 /blog-culpa-por-no-perdonar.html /blog-culpa-por-no-perdonar 301!
 /blog-culpa-por-no-perdonar /blog-culpa-por-no-perdonar.html 200
 /blog-cuerpo-tenso-relacion-tranquila.html /blog-cuerpo-tenso-relacion-tranquila 301!
