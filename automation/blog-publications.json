@@ -145,6 +145,15 @@
         "publishedAt": "2026-12-07"
       },
       "deploymentVerifiedAt": "2026-12-07"
+    },
+    {
+      "videoId": "0nqD3Ohv-rE",
+      "path": "blog-decir-si-cuando-querias-decir-no.html",
+      "publishedAt": "2026-12-14",
+      "isoWeek": "2026-W51",
+      "linkedin": {
+        "status": "pending"
+      }
     }
   ]
 }
