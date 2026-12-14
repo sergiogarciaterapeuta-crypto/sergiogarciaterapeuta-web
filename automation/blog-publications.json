@@ -152,8 +152,13 @@
       "publishedAt": "2026-12-14",
       "isoWeek": "2026-W51",
       "linkedin": {
-        "status": "pending"
-      }
+        "status": "published",
+        "text": "Por qué dices que sí cuando querías decir no\n\nYa habías escrito que no. Lo borraste y mandaste un «claro, sin problema».\n\nLo que borraste era verdad. Lo que enviaste era miedo. Miedo a que se enfade. A quedar mal. A que deje de contar contigo.\n\nUn sí con los dientes apretados no es amabilidad. Es una deuda que acabas cobrando.\n\nhttps://sergiogarciaterapeuta.es/blog-decir-si-cuando-querias-decir-no",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538227778568163328/",
+        "id": "urn:li:activity:7538227778568163328",
+        "publishedAt": "2026-12-14"
+      },
+      "deploymentVerifiedAt": "2026-12-14"
     }
   ]
 }
