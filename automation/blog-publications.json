@@ -107,11 +107,58 @@
     {
       "videoId": "lTXEYkKzlyQ",
       "path": "blog-entender-al-otro-y-desaparecer.html",
-      "publishedAt": "2026-11-23",
+      "publishedAt": "2026-11-24",
       "isoWeek": "2026-W48",
       "linkedin": {
-        "status": "pending"
-      }
+        "status": "published",
+        "text": "Por qué siempre entiendes al otro y tú desapareces\n\nSiempre entiendes por qué el otro te hizo daño. Y acabas pidiéndole perdón tú.\n\nEntender al otro no es el problema. El problema es que entiendes antes de sentir. Antes de que te duela, ya has encontrado por qué no debería dolerte.\n\nComprender no te obliga a callar. Puedes entender a alguien y, aun así, decirle que no.\n\nhttps://sergiogarciaterapeuta.es/blog-entender-al-otro-y-desaparecer",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530972628753281025/",
+        "id": "urn:li:activity:7530972628753281025",
+        "publishedAt": "2026-11-24"
+      },
+      "deploymentVerifiedAt": "2026-11-24"
+    },
+    {
+      "videoId": "UfRKTWBftXU",
+      "path": "blog-cuerpo-tenso-relacion-tranquila.html",
+      "publishedAt": "2026-11-30",
+      "isoWeek": "2026-W49",
+      "linkedin": {
+        "status": "published",
+        "text": "Por qué tu cuerpo se tensa con quien dices estar bien\n\nDices que tu relación es tranquila. Y llevas meses con la mandíbula apretada cuando oyes llegar sus llaves.\n\nComo no hay gritos, piensas que hay paz. Pero a veces no hay pelea porque tú dejaste de decir lo que sientes hace mucho. Silencio no es acuerdo. Es ausencia.\n\nLa calma es que nadie te toque. La paz es poder ser tú y que nadie se vaya.\n\nhttps://sergiogarciaterapeuta.es/blog-cuerpo-tenso-relacion-tranquila",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533087800578154497/",
+        "id": "urn:li:activity:7533087800578154497",
+        "publishedAt": "2026-11-30"
+      },
+      "deploymentVerifiedAt": "2026-11-30"
+    },
+    {
+      "videoId": "KMCWXgLa6K8",
+      "path": "blog-culpa-por-no-perdonar.html",
+      "publishedAt": "2026-12-07",
+      "isoWeek": "2026-W50",
+      "linkedin": {
+        "status": "published",
+        "text": "Por qué te sientes culpable por no perdonar\n\nTe hicieron daño. Y encima de lo que te hicieron, ahora te sientes culpable por no conseguir perdonar.\n\nTe han vendido el perdón como una obligación. Y una obligación no es perdón. Es otra manera de callarte.\n\nLa pregunta no es si deberías perdonar. Es qué necesitas hoy para dejar de pagar tú lo que hizo otro.\n\nhttps://sergiogarciaterapeuta.es/blog-culpa-por-no-perdonar",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7535713712440139776/",
+        "id": "urn:li:share:7535713712440139776",
+        "publishedAt": "2026-12-07"
+      },
+      "deploymentVerifiedAt": "2026-12-07"
+    },
+    {
+      "videoId": "0nqD3Ohv-rE",
+      "path": "blog-decir-si-cuando-querias-decir-no.html",
+      "publishedAt": "2026-12-14",
+      "isoWeek": "2026-W51",
+      "linkedin": {
+        "status": "published",
+        "text": "Por qué dices que sí cuando querías decir no\n\nYa habías escrito que no. Lo borraste y mandaste un «claro, sin problema».\n\nLo que borraste era verdad. Lo que enviaste era miedo. Miedo a que se enfade. A quedar mal. A que deje de contar contigo.\n\nUn sí con los dientes apretados no es amabilidad. Es una deuda que acabas cobrando.\n\nhttps://sergiogarciaterapeuta.es/blog-decir-si-cuando-querias-decir-no",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538227778568163328/",
+        "id": "urn:li:activity:7538227778568163328",
+        "publishedAt": "2026-12-14"
+      },
+      "deploymentVerifiedAt": "2026-12-14"
     }
   ]
 }
