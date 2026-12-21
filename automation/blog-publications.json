@@ -159,6 +159,15 @@
         "publishedAt": "2026-12-14"
       },
       "deploymentVerifiedAt": "2026-12-14"
+    },
+    {
+      "videoId": "swpsocSS_RE",
+      "path": "blog-paciente-ejemplar-en-terapia.html",
+      "publishedAt": "2026-12-21",
+      "isoWeek": "2026-W52",
+      "linkedin": {
+        "status": "pending"
+      }
     }
   ]
 }
