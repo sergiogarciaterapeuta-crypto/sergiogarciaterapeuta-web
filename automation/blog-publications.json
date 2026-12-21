@@ -166,8 +166,13 @@
       "publishedAt": "2026-12-21",
       "isoWeek": "2026-W52",
       "linkedin": {
-        "status": "pending"
-      }
+        "status": "published",
+        "text": "Terapia: por qué sales igual aunque seas buen paciente\n\nLlegas puntual. Con la semana resumida. Le das la razón a tu terapeuta antes de notar si te ha tocado.\n\nNo es que lo hagas mal. Es que lo haces demasiado bien. Aprendiste muy pronto una regla: si no doy guerra, me quieren. Y te la has traído a la consulta.\n\nLo que guardas para cuando estés mejor es justo lo que no te deja estar mejor.\n\nhttps://sergiogarciaterapeuta.es/blog-paciente-ejemplar-en-terapia",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540685320099659776/",
+        "id": "urn:li:activity:7540685320099659776",
+        "publishedAt": "2026-12-21"
+      },
+      "deploymentVerifiedAt": "2026-12-21"
     }
   ]
 }
