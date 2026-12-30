@@ -177,11 +177,16 @@
     {
       "videoId": "Vhcuej07Cpg",
       "path": "blog-culpa-al-decir-que-no.html",
-      "publishedAt": "2026-12-28",
+      "publishedAt": "2026-12-30",
       "isoWeek": "2026-W53",
       "linkedin": {
-        "status": "pending"
-      }
+        "status": "published",
+        "text": "Culpa al decir que no: ¿has hecho algo mal?\n\nLe dijiste que no a tu hermana. Y llevas toda la noche con el móvil en la mano, a punto de pedirle perdón.\n\nLa culpa no es un juez. Es una sensación. Un aviso de que has roto una costumbre.\n\nSentir culpa no prueba que hayas fallado. Prueba que estás haciendo algo distinto.\n\nhttps://sergiogarciaterapeuta.es/blog-culpa-al-decir-que-no",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7544098843974475776/",
+        "id": "urn:li:share:7544098843974475776",
+        "publishedAt": "2026-12-30"
+      },
+      "deploymentVerifiedAt": "2026-12-30"
     }
   ]
 }
